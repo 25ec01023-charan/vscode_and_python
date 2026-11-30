@@ -1,0 +1,14 @@
+total 40
+drwxr-x--- 5 saketh saketh 4096 Jul 31 02:40 .
+drwxr-xr-x 3 root   root   4096 Jul 29 19:09 ..
+-rw------- 1 saketh saketh  470 Jul 31 02:25 .bash_history
+-rw-r--r-- 1 saketh saketh  220 Jul 29 19:09 .bash_logout
+-rw-r--r-- 1 saketh saketh 3771 Jul 29 19:09 .bashrc
+drwxr-x--- 4 saketh saketh 4096 Jul 29 19:14 .cache
+drwxr-x--- 3 saketh saketh 4096 Jul 29 19:14 .config
+-rw-rw-r-- 1 saketh saketh    0 Jul 31 02:18 .motd_shown
+-rw-r--r-- 1 saketh saketh  807 Jul 29 19:09 .profile
+drwxr-xr-x 2 saketh saketh 4096 Jul 31 02:49 25EC01023
+-rw-r--r-- 1 saketh saketh  731 Jul 31 02:40 structure_check.txt
+-rw-r--r-- 1 saketh saketh    0 Jul 31 02:33 tcad_scripts.txt
+-rw-r--r-- 1 saketh saketh    0 Jul 31 02:32 tcad_sims.txt

@@ -1,0 +1,9 @@
+drwxr-xr-x charan/charan    0 2026-07-31 05:15 25ec01023/
+drwxr-xr-x charan/charan     0 2026-07-31 04:55 25ec01023/scripts/
+-rw-r--r-- charan/charan      0 2026-07-31 05:15 25ec01023/tcad_sims.txt
+drwxr-xr-x charan/charan      0 2026-07-31 05:19 25ec01023/tcad_sims/
+-rw-r--r-- charan/charan      0 2026-07-31 05:17 25ec01023/tcad_sims/device1.txt
+-rw-r--r-- charan/charan      0 2026-07-31 05:19 25ec01023/tcad_sims/device2.tx
+-rw-r--r-- charan/charan      0 2026-07-31 05:19 25ec01023/tcad_sims/device3.txt
+-rw-r--r-- charan/charan    786 2026-07-31 03:56 25ec01023/structure_check.txt
+-rw-r--r-- charan/charan      0 2026-07-31 03:52 25ec01023/tcad_scripts.txt

@@ -1,0 +1,5 @@
+pwd
+cd..
+cd tcad_sims
+tcad_sims
+
