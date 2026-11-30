@@ -1,0 +1,60 @@
+import pandas as pd 
+import matplotlib.pyplot as plt 
+import numpy as np 
+
+file_path = r'C:\Users\user\Downloads\Electrical Data\Electrical Data\MOSFET_ID_VGS.csv'
+
+try:
+    dft = pd.read_csv(file_path)
+    print("CSV file successfully loaded!")
+    print(dft.columns)
+except FileNotFoundError:
+    print(f"Error: Could not find '{file_path}'. Check the path and try again.")
+    exit()
+
+fig, ax = plt.subplots(1, 2, figsize=(11, 4.2))
+
+# Group data by V_DS
+for v_ds, g in dft.groupby('V_DS (V)'):
+
+    # Sort by V_GS before taking derivative
+    g = g.sort_values('V_GS (V)')
+
+    # Numerical derivative (mA/V = mS)
+    gm = np.gradient(g['I_D (mA)'], g['V_GS (V)'])
+
+    # Transfer characteristics
+    ax[0].plot(
+        g['V_GS (V)'],  g['I_D (mA)'], linewidth=2,
+          label=f'$V_{{DS}}$ = {v_ds} V'
+    )
+
+    # Transconductance
+    ax[1].plot(
+        g['V_GS (V)'],  gm, linewidth=2,
+        label=f'$V_{{DS}}$ = {v_ds} V'
+    )
+
+# Left plot
+ax[0].set_title( 'Transfer Characteristics',
+    fontweight='bold'
+)
+ax[0].set_xlabel('$V_{GS}$ (V)')
+ax[0].set_ylabel('$I_D$ (mA)')
+
+# Right plot
+ax[1].set_title( 'Transconductance $g_m = dI_D/dV_{GS}$',fontweight='bold'
+)
+ax[1].set_xlabel('$V_{GS}$ (V)')
+ax[1].set_ylabel('$g_m$ (mS)')
+
+# Formatting
+for a in ax: a.grid(True, linestyle='--', alpha=0.6)
+a.legend(fontsize=9)
+
+plt.tight_layout()
+plt.savefig('gm_transfer.png', dpi=300)
+
+plt.show()
+
+#peak gm = 12.75ms
